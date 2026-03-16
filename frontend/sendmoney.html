@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Send Money - FINBANK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>💸 Send Money</h2>
+
+    <input type="number" id="receiverId" placeholder="Receiver User ID">
+    <input type="number" id="amount" placeholder="Amount">
+    <input type="password" id="transactionPasskey" placeholder="Enter Passkey">
+
+    <button onclick="sendMoney()">Send</button>
+    <button onclick="goDashboard()">Back</button>
+
+    <div id="sendResult"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

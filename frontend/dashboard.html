@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FINBANK Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+    <h2>Welcome to FINBANK</h2>
+    <h3 id="welcomeUser"></h3>
+
+    <div class="dashboard-grid">
+        <button onclick="goToSendMoney()">💸 Send Money</button>
+        <button onclick="checkBalance()">💰 Check Balance</button>
+        <button onclick="addMoney()">➕ Add Money</button>
+        <button onclick="goToHistory()">📜 Transaction History</button>
+        <button onclick="logout()">🚪 Logout</button>
+    </div>
+
+    <div id="resultBox"></div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    document.getElementById("welcomeUser").innerText =
+        "Hello, " + localStorage.getItem("username");
+</script>
+</body>
+</html>
